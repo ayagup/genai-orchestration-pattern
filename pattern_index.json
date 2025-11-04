@@ -1,0 +1,607 @@
+[
+  {
+    "code_file": "patterns/01_basic_coordination/01_sequential_chain.py",
+    "documentation_file": "docs/01_basic_coordination/01_sequential_chain.md",
+    "pattern_name": "Sequential Chain"
+  },
+  {
+    "code_file": "patterns/01_basic_coordination/02_parallel_execution.py",
+    "documentation_file": "docs/01_basic_coordination/02_parallel_execution.md",
+    "pattern_name": "Parallel Execution"
+  },
+  {
+    "code_file": "patterns/01_basic_coordination/03_pipeline.py",
+    "documentation_file": "docs/01_basic_coordination/03_pipeline.md",
+    "pattern_name": "Pipeline Pattern"
+  },
+  {
+    "code_file": "patterns/01_basic_coordination/04_waterfall.py",
+    "documentation_file": "docs/01_basic_coordination/04_waterfall.md",
+    "pattern_name": "Waterfall Pattern"
+  },
+  {
+    "code_file": "patterns/02_decision_based/01_router.py",
+    "documentation_file": "docs/02_decision_based/01_router.md",
+    "pattern_name": "Router Pattern"
+  },
+  {
+    "code_file": "patterns/02_decision_based/02_selector.py",
+    "documentation_file": "docs/02_decision_based/02_selector.md",
+    "pattern_name": "Selector Pattern"
+  },
+  {
+    "code_file": "patterns/03_iterative/01_loop.py",
+    "documentation_file": "docs/03_iterative/01_loop.md",
+    "pattern_name": "Loop Pattern"
+  },
+  {
+    "code_file": "patterns/03_iterative/02_recursive.py",
+    "documentation_file": "docs/03_iterative/02_recursive.md",
+    "pattern_name": "Recursive Pattern"
+  },
+  {
+    "code_file": "patterns/03_iterative/03_retry.py",
+    "documentation_file": "docs/03_iterative/03_retry.md",
+    "pattern_name": "Retry Pattern"
+  },
+  {
+    "code_file": "patterns/03_iterative/04_refinement_loop.py",
+    "documentation_file": "docs/03_iterative/04_refinement_loop.md",
+    "pattern_name": "Refinement Loop"
+  },
+  {
+    "code_file": "patterns/04_hierarchical/01_master_worker.py",
+    "documentation_file": "docs/04_hierarchical/01_master_worker.md",
+    "pattern_name": "Master-Worker Pattern"
+  },
+  {
+    "code_file": "patterns/04_hierarchical/02_supervisor_subordinate.py",
+    "documentation_file": "docs/04_hierarchical/02_supervisor_subordinate.md",
+    "pattern_name": "Supervisor-Subordinate"
+  },
+  {
+    "code_file": "patterns/04_hierarchical/03_delegation.py",
+    "documentation_file": "docs/04_hierarchical/03_delegation.md",
+    "pattern_name": "Delegation Pattern"
+  },
+  {
+    "code_file": "patterns/04_hierarchical/04_tree_orchestration.py",
+    "documentation_file": "docs/04_hierarchical/04_tree_orchestration.md",
+    "pattern_name": "Tree Orchestration"
+  },
+  {
+    "code_file": "patterns/05_collaborative/01_debate.py",
+    "documentation_file": "docs/05_collaborative/01_debate.md",
+    "pattern_name": "Debate Pattern"
+  },
+  {
+    "code_file": "patterns/05_collaborative/01_debate_crewai.py",
+    "documentation_file": "docs/05_collaborative/01_debate_crewai.md",
+    "pattern_name": "Debate Pattern (CrewAI)"
+  },
+  {
+    "code_file": "patterns/05_collaborative/02_ensemble.py",
+    "documentation_file": "docs/05_collaborative/02_ensemble.md",
+    "pattern_name": "Ensemble Pattern"
+  },
+  {
+    "code_file": "patterns/05_collaborative/03_peer_review.py",
+    "documentation_file": "docs/05_collaborative/03_peer_review.md",
+    "pattern_name": "Peer Review Pattern"
+  },
+  {
+    "code_file": "patterns/05_collaborative/04_brainstorming.py",
+    "documentation_file": "docs/05_collaborative/04_brainstorming.md",
+    "pattern_name": "Brainstorming Pattern"
+  },
+  {
+    "code_file": "patterns/05_collaborative/05_consensus.py",
+    "documentation_file": "docs/05_collaborative/05_consensus.md",
+    "pattern_name": "Consensus Pattern"
+  },
+  {
+    "code_file": "patterns/06_feedback_control/01_feedback_loop.py",
+    "documentation_file": "docs/06_feedback_control/01_feedback_loop.md",
+    "pattern_name": "Feedback Loop Pattern"
+  },
+  {
+    "code_file": "patterns/06_feedback_control/02_critic_actor.py",
+    "documentation_file": "docs/06_feedback_control/02_critic_actor.md",
+    "pattern_name": "Critic-Actor Pattern"
+  },
+  {
+    "code_file": "patterns/06_feedback_control/03_monitor_controller.py",
+    "documentation_file": "docs/06_feedback_control/03_monitor_controller.md",
+    "pattern_name": "Monitor-Controller Pattern"
+  },
+  {
+    "code_file": "patterns/06_feedback_control/04_self_reflection.py",
+    "documentation_file": "docs/06_feedback_control/04_self_reflection.md",
+    "pattern_name": "Self-Reflection Pattern"
+  },
+  {
+    "code_file": "patterns/07_adaptive/01_dynamic_routing.py",
+    "documentation_file": "docs/07_adaptive/01_dynamic_routing.md",
+    "pattern_name": "Dynamic Routing"
+  },
+  {
+    "code_file": "patterns/07_adaptive/02_learning.py",
+    "documentation_file": "docs/07_adaptive/02_learning.md",
+    "pattern_name": "Learning Pattern"
+  },
+  {
+    "code_file": "patterns/07_adaptive/03_ab_testing.py",
+    "documentation_file": "docs/07_adaptive/03_ab_testing.md",
+    "pattern_name": "A/B Testing Pattern"
+  },
+  {
+    "code_file": "patterns/07_adaptive/04_adaptive_fallback.py",
+    "documentation_file": "docs/07_adaptive/04_adaptive_fallback.md",
+    "pattern_name": "Adaptive Fallback"
+  },
+  {
+    "code_file": "patterns/08_state_management/01_state_machine.py",
+    "documentation_file": "docs/08_state_management/01_state_machine.md",
+    "pattern_name": "State Machine Pattern"
+  },
+  {
+    "code_file": "patterns/08_state_management/02_context_passing.py",
+    "documentation_file": "docs/08_state_management/02_context_passing.md",
+    "pattern_name": "Context Passing Pattern"
+  },
+  {
+    "code_file": "patterns/08_state_management/03_memory.py",
+    "documentation_file": "docs/08_state_management/03_memory.md",
+    "pattern_name": "Memory Pattern"
+  },
+  {
+    "code_file": "patterns/08_state_management/04_blackboard.py",
+    "documentation_file": "docs/08_state_management/04_blackboard.md",
+    "pattern_name": "Blackboard Pattern"
+  },
+  {
+    "code_file": "patterns/09_error_handling/01_try_catch.py",
+    "documentation_file": "docs/09_error_handling/01_try_catch.md",
+    "pattern_name": "Try-Catch Pattern"
+  },
+  {
+    "code_file": "patterns/09_error_handling/02_circuit_breaker.py",
+    "documentation_file": "docs/09_error_handling/02_circuit_breaker.md",
+    "pattern_name": "Circuit Breaker Pattern"
+  },
+  {
+    "code_file": "patterns/09_error_handling/03_bulkhead.py",
+    "documentation_file": "docs/09_error_handling/03_bulkhead.md",
+    "pattern_name": "Bulkhead Pattern"
+  },
+  {
+    "code_file": "patterns/09_error_handling/04_compensation.py",
+    "documentation_file": "docs/09_error_handling/04_compensation.md",
+    "pattern_name": "Compensation Pattern"
+  },
+  {
+    "code_file": "patterns/10_optimization/01_map_reduce.py",
+    "documentation_file": "docs/10_optimization/01_map_reduce.md",
+    "pattern_name": "Map-Reduce Pattern"
+  },
+  {
+    "code_file": "patterns/10_optimization/02_fan_out_fan_in.py",
+    "documentation_file": "docs/10_optimization/02_fan_out_fan_in.md",
+    "pattern_name": "Fan-Out/Fan-In Pattern"
+  },
+  {
+    "code_file": "patterns/10_optimization/03_scatter_gather.py",
+    "documentation_file": "docs/10_optimization/03_scatter_gather.md",
+    "pattern_name": "Scatter-Gather Pattern"
+  },
+  {
+    "code_file": "patterns/10_optimization/04_load_balancing.py",
+    "documentation_file": "docs/10_optimization/04_load_balancing.md",
+    "pattern_name": "Load Balancing Pattern"
+  },
+  {
+    "code_file": "patterns/11_communication/01_message_passing.py",
+    "documentation_file": "docs/11_communication/01_message_passing.md",
+    "pattern_name": "Message Passing Pattern"
+  },
+  {
+    "code_file": "patterns/11_communication/02_publish_subscribe.py",
+    "documentation_file": "docs/11_communication/02_publish_subscribe.md",
+    "pattern_name": "Publish-Subscribe Pattern"
+  },
+  {
+    "code_file": "patterns/11_communication/03_request_response.py",
+    "documentation_file": "docs/11_communication/03_request_response.md",
+    "pattern_name": "Request-Response Pattern"
+  },
+  {
+    "code_file": "patterns/11_communication/04_streaming.py",
+    "documentation_file": "docs/11_communication/04_streaming.md",
+    "pattern_name": "Streaming Pattern"
+  },
+  {
+    "code_file": "patterns/12_specialization/01_expert.py",
+    "documentation_file": "docs/12_specialization/01_expert.md",
+    "pattern_name": "Expert Pattern"
+  },
+  {
+    "code_file": "patterns/12_specialization/02_role_based.py",
+    "documentation_file": "docs/12_specialization/02_role_based.md",
+    "pattern_name": "Role-Based Pattern"
+  },
+  {
+    "code_file": "patterns/12_specialization/03_skill_based_routing.py",
+    "documentation_file": "docs/12_specialization/03_skill_based_routing.md",
+    "pattern_name": "Skill-Based Routing"
+  },
+  {
+    "code_file": "patterns/12_specialization/04_capability.py",
+    "documentation_file": "docs/12_specialization/04_capability.md",
+    "pattern_name": "Capability Pattern"
+  },
+  {
+    "code_file": "patterns/13_quality_assurance/01_validation.py",
+    "documentation_file": "docs/13_quality_assurance/01_validation.md",
+    "pattern_name": "Validation Pattern"
+  },
+  {
+    "code_file": "patterns/13_quality_assurance/02_testing.py",
+    "documentation_file": "docs/13_quality_assurance/02_testing.md",
+    "pattern_name": "Testing Pattern"
+  },
+  {
+    "code_file": "patterns/13_quality_assurance/03_verification.py",
+    "documentation_file": "docs/13_quality_assurance/03_verification.md",
+    "pattern_name": "Verification Pattern"
+  },
+  {
+    "code_file": "patterns/13_quality_assurance/04_audit.py",
+    "documentation_file": "docs/13_quality_assurance/04_audit.md",
+    "pattern_name": "Audit Pattern"
+  },
+  {
+    "code_file": "patterns/14_scalability/01_horizontal_scaling.py",
+    "documentation_file": "docs/14_scalability/01_horizontal_scaling.md",
+    "pattern_name": "Horizontal Scaling Pattern"
+  },
+  {
+    "code_file": "patterns/14_scalability/02_vertical_scaling.py",
+    "documentation_file": "docs/14_scalability/02_vertical_scaling.md",
+    "pattern_name": "Vertical Scaling Pattern"
+  },
+  {
+    "code_file": "patterns/14_scalability/03_elastic.py",
+    "documentation_file": "docs/14_scalability/03_elastic.md",
+    "pattern_name": "Elastic Pattern"
+  },
+  {
+    "code_file": "patterns/14_scalability/04_sharding.py",
+    "documentation_file": "docs/14_scalability/04_sharding.md",
+    "pattern_name": "Sharding Pattern"
+  },
+  {
+    "code_file": "patterns/15_temporal/01_scheduled.py",
+    "documentation_file": "docs/15_temporal/01_scheduled.md",
+    "pattern_name": "Scheduled Pattern"
+  },
+  {
+    "code_file": "patterns/15_temporal/02_event_driven.py",
+    "documentation_file": "docs/15_temporal/02_event_driven.md",
+    "pattern_name": "Event-Driven Pattern"
+  },
+  {
+    "code_file": "patterns/15_temporal/03_deadline.py",
+    "documentation_file": "docs/15_temporal/03_deadline.md",
+    "pattern_name": "Deadline Pattern"
+  },
+  {
+    "code_file": "patterns/15_temporal/04_temporal_workflow.py",
+    "documentation_file": "docs/15_temporal/04_temporal_workflow.md",
+    "pattern_name": "Temporal Workflow"
+  },
+  {
+    "code_file": "patterns/16_resource_management/01_pool.py",
+    "documentation_file": "docs/16_resource_management/01_pool.md",
+    "pattern_name": "Pool Pattern"
+  },
+  {
+    "code_file": "patterns/16_resource_management/02_throttling.py",
+    "documentation_file": "docs/16_resource_management/02_throttling.md",
+    "pattern_name": "Throttling Pattern"
+  },
+  {
+    "code_file": "patterns/16_resource_management/03_quota.py",
+    "documentation_file": "docs/16_resource_management/03_quota.md",
+    "pattern_name": "Quota Pattern"
+  },
+  {
+    "code_file": "patterns/16_resource_management/04_priority_queue.py",
+    "documentation_file": "docs/16_resource_management/04_priority_queue.md",
+    "pattern_name": "Priority Queue Pattern"
+  },
+  {
+    "code_file": "patterns/17_composition/01_composite_agent.py",
+    "documentation_file": "docs/17_composition/01_composite_agent.md",
+    "pattern_name": "Composite Agent Pattern"
+  },
+  {
+    "code_file": "patterns/17_composition/02_aggregator.py",
+    "documentation_file": "docs/17_composition/02_aggregator.md",
+    "pattern_name": "Aggregator Pattern"
+  },
+  {
+    "code_file": "patterns/17_composition/03_splitter.py",
+    "documentation_file": "docs/17_composition/03_splitter.md",
+    "pattern_name": "Splitter Pattern"
+  },
+  {
+    "code_file": "patterns/17_composition/04_chain_of_responsibility.py",
+    "documentation_file": "docs/17_composition/04_chain_of_responsibility.md",
+    "pattern_name": "Chain of Responsibility"
+  },
+  {
+    "code_file": "patterns/18_security/01_authentication.py",
+    "documentation_file": "docs/18_security/01_authentication.md",
+    "pattern_name": "Authentication Pattern"
+  },
+  {
+    "code_file": "patterns/18_security/02_authorization.py",
+    "documentation_file": "docs/18_security/02_authorization.md",
+    "pattern_name": "Authorization Pattern"
+  },
+  {
+    "code_file": "patterns/18_security/03_encryption.py",
+    "documentation_file": "docs/18_security/03_encryption.md",
+    "pattern_name": "Encryption Pattern"
+  },
+  {
+    "code_file": "patterns/18_security/04_sandboxing.py",
+    "documentation_file": "docs/18_security/04_sandboxing.md",
+    "pattern_name": "Sandboxing Pattern"
+  },
+  {
+    "code_file": "patterns/19_observability/01_logging.py",
+    "documentation_file": "docs/19_observability/01_logging.md",
+    "pattern_name": "Logging Pattern"
+  },
+  {
+    "code_file": "patterns/19_observability/02_metrics.py",
+    "documentation_file": "docs/19_observability/02_metrics.md",
+    "pattern_name": "Metrics Pattern"
+  },
+  {
+    "code_file": "patterns/19_observability/03_tracing.py",
+    "documentation_file": "docs/19_observability/03_tracing.md",
+    "pattern_name": "Tracing Pattern"
+  },
+  {
+    "code_file": "patterns/19_observability/04_dashboard.py",
+    "documentation_file": "docs/19_observability/04_dashboard.md",
+    "pattern_name": "Dashboard Pattern"
+  },
+  {
+    "code_file": "patterns/20_integration/01_adapter.py",
+    "documentation_file": "docs/20_integration/01_adapter.md",
+    "pattern_name": "Adapter Pattern"
+  },
+  {
+    "code_file": "patterns/20_integration/02_gateway.py",
+    "documentation_file": "docs/20_integration/02_gateway.md",
+    "pattern_name": "Gateway Pattern"
+  },
+  {
+    "code_file": "patterns/20_integration/03_mediator.py",
+    "documentation_file": "docs/20_integration/03_mediator.md",
+    "pattern_name": "Mediator Pattern"
+  },
+  {
+    "code_file": "patterns/20_integration/04_bridge.py",
+    "documentation_file": "docs/20_integration/04_bridge.md",
+    "pattern_name": "Bridge Pattern"
+  },
+  {
+    "code_file": "patterns/21_advanced_coordination/01_saga.py",
+    "documentation_file": "docs/21_advanced_coordination/01_saga.md",
+    "pattern_name": "Saga Pattern"
+  },
+  {
+    "code_file": "patterns/21_advanced_coordination/02_orchestration_choreography.py",
+    "documentation_file": "docs/21_advanced_coordination/02_orchestration_choreography.md",
+    "pattern_name": "Orchestration vs Choreography"
+  },
+  {
+    "code_file": "patterns/21_advanced_coordination/03_event_sourcing.py",
+    "documentation_file": "docs/21_advanced_coordination/03_event_sourcing.md",
+    "pattern_name": "Event Sourcing Pattern"
+  },
+  {
+    "code_file": "patterns/21_advanced_coordination/04_cqrs.py",
+    "documentation_file": "docs/21_advanced_coordination/04_cqrs.md",
+    "pattern_name": "CQRS Pattern"
+  },
+  {
+    "code_file": "patterns/22_meta_orchestration/01_self_organizing.py",
+    "documentation_file": "docs/22_meta_orchestration/01_self_organizing.md",
+    "pattern_name": "Self-Organizing Pattern"
+  },
+  {
+    "code_file": "patterns/22_meta_orchestration/02_meta_learning.py",
+    "documentation_file": "docs/22_meta_orchestration/02_meta_learning.md",
+    "pattern_name": "Meta-Learning Pattern"
+  },
+  {
+    "code_file": "patterns/22_meta_orchestration/03_pattern_selection.py",
+    "documentation_file": "docs/22_meta_orchestration/03_pattern_selection.md",
+    "pattern_name": "Pattern Selection Pattern"
+  },
+  {
+    "code_file": "patterns/22_meta_orchestration/04_hybrid.py",
+    "documentation_file": "docs/22_meta_orchestration/04_hybrid.md",
+    "pattern_name": "Hybrid Pattern"
+  },
+  {
+    "code_file": "patterns/23_domain_specific/01_rag.py",
+    "documentation_file": "docs/23_domain_specific/01_rag.md",
+    "pattern_name": "Retrieval-Augmented Generation (RAG)"
+  },
+  {
+    "code_file": "patterns/23_domain_specific/02_tool_use.py",
+    "documentation_file": "docs/23_domain_specific/02_tool_use.md",
+    "pattern_name": "Tool-Use Pattern"
+  },
+  {
+    "code_file": "patterns/23_domain_specific/03_planning.py",
+    "documentation_file": "docs/23_domain_specific/03_planning.md",
+    "pattern_name": "Planning Pattern"
+  },
+  {
+    "code_file": "patterns/23_domain_specific/04_reasoning.py",
+    "documentation_file": "docs/23_domain_specific/04_reasoning.md",
+    "pattern_name": "Reasoning Pattern"
+  },
+  {
+    "code_file": "patterns/24_resilience/01_redundancy.py",
+    "documentation_file": "docs/24_resilience/01_redundancy.md",
+    "pattern_name": "Redundancy Pattern"
+  },
+  {
+    "code_file": "patterns/24_resilience/02_graceful_degradation.py",
+    "documentation_file": "docs/24_resilience/02_graceful_degradation.md",
+    "pattern_name": "Graceful Degradation"
+  },
+  {
+    "code_file": "patterns/24_resilience/03_health_check.py",
+    "documentation_file": "docs/24_resilience/03_health_check.md",
+    "pattern_name": "Health Check Pattern"
+  },
+  {
+    "code_file": "patterns/24_resilience/04_isolation.py",
+    "documentation_file": "docs/24_resilience/04_isolation.md",
+    "pattern_name": "Isolation Pattern"
+  },
+  {
+    "code_file": "patterns/25_experimental/01_swarm.py",
+    "documentation_file": "docs/25_experimental/01_swarm.md",
+    "pattern_name": "Swarm Pattern"
+  },
+  {
+    "code_file": "patterns/25_experimental/02_genetic_algorithm.py",
+    "documentation_file": "docs/25_experimental/02_genetic_algorithm.md",
+    "pattern_name": "Genetic Algorithm Pattern"
+  },
+  {
+    "code_file": "patterns/25_experimental/03_reinforcement_learning.py",
+    "documentation_file": "docs/25_experimental/03_reinforcement_learning.md",
+    "pattern_name": "Reinforcement Learning Pattern"
+  },
+  {
+    "code_file": "patterns/25_experimental/04_multi_agent_simulation.py",
+    "documentation_file": "docs/25_experimental/04_multi_agent_simulation.md",
+    "pattern_name": "Multi-Agent Simulation"
+  },
+  {
+    "code_file": "patterns/25_experimental/05_quantum_inspired.py",
+    "documentation_file": "docs/25_experimental/05_quantum_inspired.md",
+    "pattern_name": "Quantum-Inspired Pattern"
+  },
+  {
+    "code_file": "patterns/26_cross_cutting/01_transaction.py",
+    "documentation_file": "docs/26_cross_cutting/01_transaction.md",
+    "pattern_name": "Transaction Pattern"
+  },
+  {
+    "code_file": "patterns/26_cross_cutting/02_versioning.py",
+    "documentation_file": "docs/26_cross_cutting/02_versioning.md",
+    "pattern_name": "Versioning Pattern"
+  },
+  {
+    "code_file": "patterns/26_cross_cutting/03_configuration.py",
+    "documentation_file": "docs/26_cross_cutting/03_configuration.md",
+    "pattern_name": "Configuration Pattern"
+  },
+  {
+    "code_file": "patterns/26_cross_cutting/04_localization.py",
+    "documentation_file": "docs/26_cross_cutting/04_localization.md",
+    "pattern_name": "Localization Pattern"
+  },
+  {
+    "code_file": "patterns/27_optimization_efficiency/01_caching.py",
+    "documentation_file": "docs/27_optimization_efficiency/01_caching.md",
+    "pattern_name": "Caching Pattern"
+  },
+  {
+    "code_file": "patterns/27_optimization_efficiency/02_lazy_evaluation.py",
+    "documentation_file": "docs/27_optimization_efficiency/02_lazy_evaluation.md",
+    "pattern_name": "Lazy Evaluation Pattern"
+  },
+  {
+    "code_file": "patterns/27_optimization_efficiency/03_batching.py",
+    "documentation_file": "docs/27_optimization_efficiency/03_batching.md",
+    "pattern_name": "Batching Pattern"
+  },
+  {
+    "code_file": "patterns/27_optimization_efficiency/04_prefetching.py",
+    "documentation_file": "docs/27_optimization_efficiency/04_prefetching.md",
+    "pattern_name": "Prefetching Pattern"
+  },
+  {
+    "code_file": "patterns/28_user_interaction/01_interactive.py",
+    "documentation_file": "docs/28_user_interaction/01_interactive.md",
+    "pattern_name": "Interactive Pattern"
+  },
+  {
+    "code_file": "patterns/28_user_interaction/02_conversational.py",
+    "documentation_file": "docs/28_user_interaction/02_conversational.md",
+    "pattern_name": "Conversational Pattern"
+  },
+  {
+    "code_file": "patterns/28_user_interaction/03_progressive_disclosure.py",
+    "documentation_file": "docs/28_user_interaction/03_progressive_disclosure.md",
+    "pattern_name": "Progressive Disclosure"
+  },
+  {
+    "code_file": "patterns/28_user_interaction/04_feedback_collection.py",
+    "documentation_file": "docs/28_user_interaction/04_feedback_collection.md",
+    "pattern_name": "Feedback Collection Pattern"
+  },
+  {
+    "code_file": "patterns/29_testing_simulation/01_mock.py",
+    "documentation_file": "docs/29_testing_simulation/01_mock.md",
+    "pattern_name": "Mock Pattern"
+  },
+  {
+    "code_file": "patterns/29_testing_simulation/02_chaos_engineering.py",
+    "documentation_file": "docs/29_testing_simulation/02_chaos_engineering.md",
+    "pattern_name": "Chaos Engineering Pattern"
+  },
+  {
+    "code_file": "patterns/29_testing_simulation/03_canary.py",
+    "documentation_file": "docs/29_testing_simulation/03_canary.md",
+    "pattern_name": "Canary Pattern"
+  },
+  {
+    "code_file": "patterns/29_testing_simulation/04_shadow.py",
+    "documentation_file": "docs/29_testing_simulation/04_shadow.md",
+    "pattern_name": "Shadow Pattern"
+  },
+  {
+    "code_file": "patterns/30_documentation/01_provenance.py",
+    "documentation_file": "docs/30_documentation/01_provenance.md",
+    "pattern_name": "Provenance Pattern"
+  },
+  {
+    "code_file": "patterns/30_documentation/02_explanation.py",
+    "documentation_file": "docs/30_documentation/02_explanation.md",
+    "pattern_name": "Explanation Pattern"
+  },
+  {
+    "code_file": "patterns/30_documentation/03_documentation.py",
+    "documentation_file": "docs/30_documentation/03_documentation.md",
+    "pattern_name": "Documentation Pattern"
+  },
+  {
+    "code_file": "patterns/30_documentation/04_visualization.py",
+    "documentation_file": "docs/30_documentation/04_visualization.md",
+    "pattern_name": "Visualization Pattern"
+  }
+]
